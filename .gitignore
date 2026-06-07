@@ -35,3 +35,8 @@ TestResults/
 coverage/
 *.trx
 *.coveragexml
+
+# Next.js
+frontend/.next/
+frontend/node_modules/
+frontend/.env.local
